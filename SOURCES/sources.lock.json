@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "File-Find-Object-0.3.9.tar.gz",
+      "gost12": "f43f89f012623e7d1a4c24571836e165da9024f59244a0edb5a9da173b549e69",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "File-Find-Object-0.3.9.tar.gz",
+      "remote_url": "https://www.cpan.org/modules/by-module/File/File-Find-Object-0.3.9.tar.gz",
+      "sha256": "7e99afe4a9d992fcef1dfea42e1f95475706aed94f185068a89f729b512735f8",
+      "size": 29960,
+      "token": "https://www.cpan.org/modules/by-module/File/File-Find-Object-0.3.9.tar.gz",
+      "wanted": "File-Find-Object-0.3.9.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-File-Find-Object",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.3.9-1",
+    "name": "perl-File-Find-Object",
+    "release": "1",
+    "version": "0.3.9"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-File-Find-Object.spec",
+    "gost12": "0bc37b1256aea7bfd25c5b09bce4aee58340d782af7233f72039c249e4c5161d",
+    "preprocessed_sha256": "9c1b4001e1a52660532fbb36561df27cba284c8919b11b58a2f800a69b704174",
+    "sha256": "cad48eb895431947b9c47654bab70bcb3f6f9c08f8ca159599f00794d2b28d84"
+  }
+}

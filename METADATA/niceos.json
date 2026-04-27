@@ -1,0 +1,115 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-file-find-object:perl-file-find-object:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Class::XSAccessor)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Fcntl)",
+      "perl(File::Path)",
+      "perl(File::Spec)",
+      "perl(File::TreeCreate)",
+      "perl(IO::Handle)",
+      "perl(IPC::Open3)",
+      "perl(List::Util)",
+      "perl(Test::File) >= 1.993",
+      "perl(Test::More) >= 0.88",
+      "perl(blib)",
+      "perl(integer)",
+      "perl(lib)",
+      "perl(parent)",
+      "perl(strict)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-File-Find-Object@0.3.9-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "69ea1625e27c6b28398d003db6ba09aa2845afd3af24edaddcbc1fcfa8dfbe41",
+  "metadata_format": 2,
+  "package_dir": "perl-File-Find-Object",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-File-Find-Object.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "File-Find-Object-0.3.9.tar.gz",
+        "gost12": "f43f89f012623e7d1a4c24571836e165da9024f59244a0edb5a9da173b549e69",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "File-Find-Object-0.3.9.tar.gz",
+        "remote_url": "https://www.cpan.org/modules/by-module/File/File-Find-Object-0.3.9.tar.gz",
+        "sha256": "7e99afe4a9d992fcef1dfea42e1f95475706aed94f185068a89f729b512735f8",
+        "size": 29960,
+        "token": "https://www.cpan.org/modules/by-module/File/File-Find-Object-0.3.9.tar.gz",
+        "wanted": "File-Find-Object-0.3.9.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.3.9-1",
+    "gost12": "0bc37b1256aea7bfd25c5b09bce4aee58340d782af7233f72039c249e4c5161d",
+    "license": "GPL-2.0-or-later OR Artistic-2.0",
+    "name_tag": "perl-File-Find-Object",
+    "preprocessed_sha256": "9c1b4001e1a52660532fbb36561df27cba284c8919b11b58a2f800a69b704174",
+    "release": "1",
+    "sha256": "cad48eb895431947b9c47654bab70bcb3f6f9c08f8ca159599f00794d2b28d84",
+    "summary": "Object oriented File::Find replacement",
+    "url": "https://metacpan.org/release/File-Find-Object",
+    "version": "0.3.9"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "metacpan.org",
+      "www.cpan.org"
+    ]
+  }
+}
